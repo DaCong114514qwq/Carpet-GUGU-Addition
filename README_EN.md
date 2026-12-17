@@ -24,8 +24,8 @@
 
 | Minecraft Version | 状态 | Latest Supported Version |
 |-------------------|--------|--------------------------|
-| **26.x** | Active | v1.1.3 |
-| **1.21.x** | Active | v1.1.3 |
+| **26.x** | Active | v1.1.4 |
+| **1.21.x** | Active | v1.1.4 |
 
 
 ## Features (Carpet Rules)
