@@ -15,7 +15,11 @@ public class SettingsManagerMixin {
     //#else
     @Inject(method = "lambda$registerCommand$1", at = @At("HEAD"), cancellable = true)
     //#endif
-    private void carpet(CommandSourceStack player, CallbackInfoReturnable<Boolean> cir) {
+    //#if MC <= 260300
+    //$$private void carpet(CommandSourceStack player, CallbackInfoReturnable<Boolean> cir) {
+    //#else
+    private static void carpet(CallbackInfoReturnable<Object> cir) {
+    //#endif
         if(GUGUSettings.openCarpetPermissionServer) {
             cir.setReturnValue(true);
         }
